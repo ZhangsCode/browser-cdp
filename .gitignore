@@ -1,0 +1,22 @@
+node_modules/
+*.exe
+*.pdb
+*.log
+*.png
+*.jpg
+*.zip
+.env*
+*.local
+*.har
+*.trace
+*AIProfile/
+User Data/
+profiles/
+sessions/
+storageState*.json
+playwright-report/
+test-results/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

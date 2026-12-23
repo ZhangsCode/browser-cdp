@@ -1,0 +1,12 @@
+{
+  "name": "browser-cdp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Codex skill for Microsoft Edge and Google Chrome on Windows over local CDP",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/config.test.js",
+    "doctor": "node scripts/browser.js doctor --all"
+  },
+  "dependencies": { "playwright-core": "1.63.0" }
+}

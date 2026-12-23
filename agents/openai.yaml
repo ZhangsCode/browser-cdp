@@ -1,0 +1,4 @@
+interface:
+  display_name: "Browser CDP"
+  short_description: "使用本机 CDP 控制 Edge 和 Chrome 的独立浏览器窗口"
+  default_prompt: "用 $browser-cdp 检查本机 Edge 和 Chrome 的调试连接，并列出已打开的标签页。"
